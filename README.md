@@ -56,7 +56,7 @@ In a self-hosted environment, setting up services is only half the job: knowing 
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/TiagoGouveiaDev/homelab-monitoring-stack.git](https://github.com/TiagoGouveiaDev/homelab-monitoring-stack.git)
+git clone https://github.com/TiagoGouveiaDev/homelab-monitoring-stack.git
 cd homelab-monitoring-stack
 ```
 
